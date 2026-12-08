@@ -86,7 +86,7 @@ void reset_counter()
 	jiffies = 0;
 }
 
-delay_ms(int ms)
+void delay_ms(int ms)
 {
 int i;
 	for(i = 0; i < ms; ++i)
@@ -99,7 +99,7 @@ time(time_t *t)
 	return sys_now()/1000 + starttime;
 }
 
-udelay(int us)
+void udelay(int us)
 {
 	cfe_usleep(us);
 }
