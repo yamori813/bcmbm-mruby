@@ -1,6 +1,6 @@
 #!/bin/sh
 
-MRUBYVER=4.0.0
+MRUBYVER=4.1.1
 
 CDIR=`pwd`
 
@@ -14,7 +14,7 @@ if [ ! -d mruby ]; then
 
 mkdir mruby
 
-tar -zxf ${MRUBYVER}.tar.gz -C mruby --strip-components 1
+tar -zxf mruby-${MRUBYVER}.tar.gz -C mruby --strip-components 1
 
 fi
 
